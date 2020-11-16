@@ -1,1 +1,22 @@
-Welcome to the libfsxfs wiki!
+libfsxfs is a library to access the SGI X File System (XFS)
+
+Project information:
+
+* Status: experimental
+* Licence: LGPLv3+
+
+Read-only supported XFS formats:
+
+* version 4 and 5
+
+Unsupported XFS format features:
+
+* extended attributes
+* XFS version 1, 2 or 3
+
+For more information see:
+
+* [How to build from source](https://github.com/libyal/libfsxfs/wiki/Building)
+* [Downloads](https://github.com/libyal/libfsxfs/releases)
+* [Documentation](https://github.com/libyal/libfsxfs/tree/master/documentation)
+
