@@ -494,6 +494,17 @@ To install, e.g. the library:
 sudo dpkg -i libfsxfs_<version>-1_<arch>.deb
 ```
 
+## Troubleshooting
+
+```
+dpkg-source: error: can't build with source format '3.0 (quilt)': no upstream tarball' found at ../libfsxfs-<version>.orig.tar.{bz2,gz,lzma,xz}
+```
+
+This means dpkg-buildpackage cannot find the source distribution package. Make sure it is provided as:
+```
+../libfsxfs-<version>.orig.tar.gz
+```
+
 # Using RedHat package tools (RPM)
 To build libfsxfs using the RedHat package tools make sure you have the following packages installed:
 ```
