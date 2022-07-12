@@ -8,15 +8,15 @@ Project information:
 Read-only supported XFS formats:
 
 * version 4 and 5
+* extended attributes
 
 Unsupported XFS format features:
 
-* extended attributes
 * XFS version 1, 2 or 3
 
 For more information see:
 
 * [How to build from source](https://github.com/libyal/libfsxfs/wiki/Building)
 * [Downloads](https://github.com/libyal/libfsxfs/releases)
-* [Documentation](https://github.com/libyal/libfsxfs/tree/master/documentation)
+* [Documentation](https://github.com/libyal/libfsxfs/tree/main/documentation)
 
