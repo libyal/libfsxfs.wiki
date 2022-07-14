@@ -1,4 +1,4 @@
-libfsxfs is a library to access the SGI X File System (XFS)
+libfsxfs is a library to access the X File System (XFS) format.
 
 Project information:
 

@@ -30,9 +30,9 @@ Note that fsxfsmount takes an offset in bytes if you're copying the output from 
 fsxfsmount -o $(( 1024 * 512 )) image.raw /mnt/fuse
 ```
 
-This will expose a file system contained in the XFS volume.
+This will expose file entries contained in the XFS volume.
 ```
-/mnt/fuse/fsxfs1
+/mnt/fuse/usr/bin/bash
 ```
 
 If you get the error:
@@ -42,17 +42,6 @@ No sub system to mount FSXFS.
 
 That means fuse was not detected when building the fsxfstools, check if you have fuse-dev installed and if ./configure is able to detect it.
 The last part of the ./configure output shows you this in an overview.
-
-If your operating system supports loop devices, such as Linux, mount can be used
-to mount the device file as a loop device:
-```
-mount -o loop,ro /mnt/fuse/fsxfs1 /mnt/file_system
-```
-
-On Mac OS hdiutil can be used to mount the device file:
-```
-hdiutil attach -imagekey diskimage-class=CRawDiskImage -nomount /mnt/fuse/fsxfs1
-```
 
 ## Obtaining the volume offset
 There are several ways to obtain the volume offset.

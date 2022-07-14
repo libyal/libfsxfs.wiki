@@ -351,9 +351,11 @@ Get the Dokan from: http://dokan-dev.github.io and install the library and
 driver.
 
 ## Python-bindings
-To compile the pyfsxfs Python-bindings you'll need the Python development files which are part of the Python.org windows installer package.
+
+To compile the pyfsxfs Python-bindings you'll need the Python development files which are part of the Python.org Windows installer package.
 
 The Microsoft Visual Studio files are configured to look in:
+
 ```
 C:\Python2.7\
 ```
@@ -452,23 +454,25 @@ This will create a subdirectory named vs2010 which contains the Visual Studio
 # Using Debian package tools (DEB)
 
 To build libfsxfs using the Debian package tools make sure you have the following packages installed:
+
 ```
-sudo apt install build-essential debhelper fakeroot autotools-dev libssl-dev libfuse-dev python-dev python-setuptools python3-dev python3-setuptools
+sudo apt install autotools-dev build-essential debhelper dh-autoreconf dh-python fakeroot pkg-config libssl-dev libfuse-dev python3-dev python3-setuptools
 ```
 
 If you downloaded the source using git make sure to run ./configure at least once to generate the dpkg packaging files.
 
 To build the Debian packages change into the source directory and run:
+
 ```
 cp -rf dpkg debian
 dpkg-buildpackage -rfakeroot
 ```
 
 This will create the following files in the parent directory:
+
 ```
 libfsxfs_<version>-1_<arch>.deb
 libfsxfs-dev_<version>-1_<arch>.deb
-libfsxfs-python_<version>-1_<arch>.deb
 libfsxfs-python3_<version>-1_<arch>.deb
 libfsxfs-tools_<version>-1_<arch>.deb
 ```
@@ -485,6 +489,7 @@ dpkg-source: error: can't build with source format '3.0 (quilt)': no upstream ta
 ```
 
 This means dpkg-buildpackage cannot find the source distribution package. Make sure it is provided as:
+
 ```
 ../libfsxfs-<version>.orig.tar.gz
 ```
@@ -492,7 +497,7 @@ This means dpkg-buildpackage cannot find the source distribution package. Make s
 # Using RedHat package tools (RPM)
 To build libfsxfs using the RedHat package tools make sure you have the following packages installed:
 ```
-dnf install rpm-build openssl-devel fuse-devel python-devel python3-devel
+dnf install rpm-build openssl-devel fuse-devel python3-devel
 ```
 
 To build:
@@ -505,7 +510,6 @@ This will create the following files in the rpmbuild directory:
 ```
 ~/rpmbuild/RPMS/<arch>/libfsxfs-<version>-1.<arch>.rpm
 ~/rpmbuild/RPMS/<arch>/libfsxfs-devel-<version>-1.<arch>.rpm
-~/rpmbuild/RPMS/<arch>/libfsxfs-python-<version>-1.<arch>.rpm
 ~/rpmbuild/RPMS/<arch>/libfsxfs-python3-<version>-1.<arch>.rpm
 ~/rpmbuild/RPMS/<arch>/libfsxfs-tools-<version>-1.<arch>.rpm
 ~/rpmbuild/SRPMS/libfsxfs-<version>-1.src.rpm
