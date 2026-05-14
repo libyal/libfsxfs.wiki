@@ -30,7 +30,7 @@ Note that fsxfsmount takes an offset in bytes if you're copying the output from 
 fsxfsmount -o $(( 1024 * 512 )) image.raw /mnt/fuse
 ```
 
-This will expose file entries contained in the XFS volume.
+This will expose a file system contained in the XFS volume.
 ```
 /mnt/fuse/usr/bin/bash
 ```
