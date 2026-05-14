@@ -32,7 +32,7 @@ fsxfsmount -o $(( 1024 * 512 )) image.raw /mnt/fuse
 
 This will expose a file system contained in the XFS volume.
 ```
-/mnt/fuse/usr/bin/bash
+/mnt/fuse/etc/bash.bashrc
 ```
 
 If you get the error:
@@ -89,7 +89,7 @@ At the moment the fsxfsmount keeps a hold on the console.
 
 This will expose a file system contained in the XFS volume.
 ```
-X:\FSXFS1
+X:\etc\bash.bashrc
 ```
 
 # Unmounting
